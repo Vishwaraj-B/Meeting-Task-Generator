@@ -1,0 +1,29 @@
+# Core ML/DL
+torch>=2.0.0
+torchaudio>=2.0.0
+openai-whisper>=20231117
+transformers>=4.35.0
+datasets>=2.14.0
+
+# Speaker Diarization
+pyannote.audio>=3.1.0
+
+# NLP
+spacy>=3.7.0
+# Download model: python -m spacy download en_core_web_trf
+
+# Audio Processing
+sounddevice>=0.4.6
+soundfile>=0.12.1
+librosa>=0.10.1
+pydub>=0.25.1
+
+# Web App
+streamlit>=1.28.0
+
+# Utilities
+numpy>=1.24.0
+pandas>=1.5.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+huggingface-hub>=0.19.0
